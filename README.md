@@ -1,51 +1,21 @@
-# advent-of-code
+# Advent of Code
 
 My Advent of Code solutions 🎅🎄
 
-#### Running a solution
+#### Running a solution (2026)
 
-Run a specific solution using cargo
+Just `cd` into a directory and `go run .` it
+
+#### Running a solution (2022-2025)
 
 ```bash
+# Run a specific solution using cargo
 cargo run -p aoc{year}_d{day}
-```
 
-For example
+# View the puzzle's text for a given day
+cat puzzles/{year}/d{day}/puzzle.txt
 
-```bash
-cargo run -p aoc2022_d10
-```
-
-#### Viewing the puzzle's text
-
-View the puzzle's text for a given day
-
-```bash
-cat puzzles/{year}/d{day}/puzzle.txt 
-```
-
-For example
-
-```bash
-cat puzzles/2022/d10/puzzle.txt
-```
-
-#### Get the puzzle input
-
-View the puzzle's input(s) for a given day
-
-```bash
-cat inputs/{year}/d{day}/input.txt 
-```
-
-For example
-
-```bash
-cat inputs/2022/d10/input.txt
-```
-
-If a puzzle has more than one input, `ls` the directory to view the naming for each file
-
-```bash
-ls inputs/2022/d05/
+# View the puzzle's input(s) for a given day
+cat inputs/{year}/d{day}/input.txt
+# If a puzzle has more than one input, `ls` the directory to view the naming for each file
 ```
